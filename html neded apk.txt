@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Fire Diamond Top-Up</title>
+
+<style>
+:root{
+    --neon:#38bdf8;
+    --gold:#facc15;
+    --green:#22c55e;
+}
+
+/* RESET */
+*{box-sizing:border-box;margin:0;padding:0;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:radial-gradient(circle at top,#0f2027,#020617);
+    color:#fff;
+}
+
+/* HEADER */
+.header{
+    padding:25px 15px;
+    text-align:center;
+    background:linear-gradient(90deg,#ff512f,#dd2476);
+    border-radius:0 0 30px 30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+.header h1{font-size:28px;}
+.header p{font-size:14px;opacity:.9;margin-top:6px;}
+
+/* SCROLL MESSAGE */
+.scroll-notice{
+    text-align:center;
+    margin:15px 0;
+    font-size:15px;
+    font-weight:600;
+    color:#fde68a;
+    animation:bounce 1.5s infinite;
+}
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(8px);}
+}
+
+/* ICONS */
+.icons{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    margin:20px 0;
+}
+.icon{
+    width:70px;height:70px;
+    border-radius:18px;
+    background:linear-gradient(180deg,#facc15,#f97316);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    color:#000;
+    box-shadow:0 0 18px rgba(250,204,21,.7);
+}
+
+/* CONTAINER */
+.container{max-width:420px;margin:auto;padding:15px;}
+
+/* CARDS */
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(14px);
+    border-radius:22px;
+    padding:18px;
+    margin-bottom:18px;
+    box-shadow:0 0 25px rgba(56,189,248,.25);
+    transition:.3s ease;
+}
+.card:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 35px rgba(56,189,248,.5);
+}
+.card h3{color:var(--neon);font-size:18px;}
+.price{font-size:20px;font-weight:700;color:var(--gold);margin:10px 0;}
+
+/* PAY BUTTON */
+.pay-btn{
+    display:block;
+    width:100%;
+    padding:14px;
+    text-align:center;
+    border-radius:16px;
+    font-weight:700;
+    color:#000;
+    text-decoration:none;
+    background:linear-gradient(90deg,#22c55e,#4ade80);
+    box-shadow:0 0 15px rgba(34,197,94,.6);
+}
+.pay-btn:active{transform:scale(.96);}
+
+/* NOTE */
+.note{
+    margin-top:25px;
+    padding:18px;
+    border-radius:20px;
+    background:linear-gradient(135deg,#7c2d12,#451a03);
+    color:#fde68a;
+    font-size:14px;
+    box-shadow:0 0 20px rgba(250,204,21,.4);
+}
+
+/* COUNTER + REVIEWS */
+.counter,.reviews{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:16px;
+    margin-top:20px;
+    box-shadow:0 0 20px rgba(56,189,248,.25);
+}
+.counter{
+    text-align:center;
+    font-size:16px;
+    font-weight:700;
+    color:#facc15;
+}
+.review{font-size:14px;margin-top:8px;}
+.review b{color:#38bdf8;}
+.small{font-size:12px;opacity:.7;margin-top:6px;}
+
+/* INSTAGRAM */
+.instagram{
+    margin-top:20px;
+    padding:16px;
+    text-align:center;
+    border-radius:20px;
+    background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+    box-shadow:0 0 25px rgba(221,42,123,.7);
+}
+.instagram a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:700;
+    font-size:16px;
+}
+
+/* FOOTER */
+footer{text-align:center;font-size:13px;opacity:.85;margin:25px 0;}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>🔥 Free Fire Diamond Store</h1>
+    <p>Fast • Secure • Trusted UPI Payment</p>
+</div>
+
+<div class="scroll-notice">
+    ⬇️ Scroll down to choose your diamond pack & pay ⬇️
+</div>
+
+<div class="icons">
+    <div class="icon">🔥</div>
+    <div class="icon">💎</div>
+    <div class="icon">🎮</div>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>💎 90 Diamonds</h3>
+        <div class="price">₹45</div>
+        <a class="pay-btn" href="upi://pay?pa=ommprakashdas27@fam&pn=FreeFire%20Diamonds&am=45&cu=INR">Pay Now</a>
+    </div>
+
+    <div class="card">
+        <h3>💎 400 Diamonds</h3>
+        <div class="price">₹150</div>
+        <a class="pay-btn" href="upi://pay?pa=ommprakashdas27@fam&pn=FreeFire%20Diamonds&am=150&cu=INR">Pay Now</a>
+    </div>
+
+    <div class="card">
+        <h3>💎 1450 Diamonds</h3>
+        <div class="price">₹700</div>
+        <a class="pay-btn" href="upi://pay?pa=ommprakashdas27@fam&pn=FreeFire%20Diamonds&am=700&cu=INR">Pay Now</a>
+    </div>
+
+    <div class="card">
+        <h3>💎 2000 Diamonds</h3>
+        <div class="price">₹750</div>
+        <a class="pay-btn" href="upi://pay?pa=ommprakashdas27@fam&pn=FreeFire%20Diamonds&am=750&cu=INR">Pay Now</a>
+    </div>
+
+    <div class="card">
+        <h3>💎 5000 Diamonds</h3>
+        <div class="price">₹1000</div>
+        <a class="pay-btn" href="upi://pay?pa=ommprakashdas27@fam&pn=FreeFire%20Diamonds&am=1000&cu=INR">Pay Now</a>
+    </div>
+    <div class="card">
+        <h3>💎 6788 Diamonds</h3>
+        <div class="price">₹4850</div>
+        <a class="pay-btn" href="upi://pay?pa=ommprakashdas27@fam&pn=FreeFire%20Diamonds&am=45&cu=INR">Pay Now</a>
+    </div>
+    <div class="note">
+        ⚠️ <b>Confirmation Required</b><br><br>
+        Send <b>₹50 Advance</b> for confirmation.<br>
+        <b>UPI:</b> ommprakashdas27@fam<br><br>
+        📸 Send payment screenshot to Instagram<br>
+        <b>@gkhb_official</b>
+    </div>
+
+    <div class="counter">
+        🔴 Community Activity (Demo)<br>
+        👀 67778 views today<br>
+        💳 50+ advance payments received
+        <div class="small">(Displayonly)</div>
+    </div>
+
+    <div class="reviews">
+        ⭐ Community Feedback 
+        <div class="review"><b>Sai</b>: Fast response and smooth payment experience.</div>
+        <div class="review"><b>Rahul</b>: Simple UPI payment, very easy.</div>
+        <div class="review"><b>Desi Gamer</b>: Clean design and clear steps.</div>
+        <div class="review"><b>SJjubhai</b>: Good support and instructions.</div>
+        <div class="review"><b>RSIDTSR</b>: Easy to understand layout.</div>
+        <div class="review"><b>Payal Gaming</b>: Beginner‑friendly and smooth.</div>
+    </div>
+
+    <div class="instagram">
+        📸 Contact on Instagram<br>
+        <a href="https://instagram.com/gkhb_official" target="_blank">@gkhb_official</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Free Fire Diamond Store • Powered by @gkhb_official
+</footer>
+
+</body>
+</html>
